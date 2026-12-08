@@ -1,0 +1,20 @@
+{
+  "name": "kfp_doctor",
+  "package": "kfp-doctor",
+  "version": "1.0.0",
+  "title": "مكتبة kfp_doctor — مكتبة kfp_doctor للغة APL للغة APL",
+  "description": "مكتبة kfp_doctor للغة APL. كلمات عربية للغة APL تلف حزمة kfp_doctor.",
+  "entry": "kfp_doctor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kfp-doctor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kfp_doctor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kfp_doctor"
+}
